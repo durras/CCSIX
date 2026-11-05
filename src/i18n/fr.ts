@@ -47,14 +47,14 @@ export const fr: Dictionary = {
     heroImageAlt: 'La Terre vue de l’espace la nuit, avec les lumières des villes qui illuminent le globe',
     heroTitle: 'Protéger la science de pointe contre ceux qui voudraient la détourner',
     heroText:
-      'Compliance and Capacity for Science and Innovation X protège les recherches qui définiront la prochaine décennie, du quantique et des semi-conducteurs aux biotechnologies et à la chimie, contre le financement illicite, la prolifération et les ingérences étrangères.',
+      'Compliance and Capacity for Science and Innovation X protège les recherches qui définiront la prochaine décennie, des technologies émergentes aux percées scientifiques, contre le financement illicite, la prolifération et les ingérences étrangères.',
     aboutUs: 'Qui nous sommes',
     ourInterventions: 'Ce que nous faisons',
     partnerWithUs: 'Devenir partenaire',
     focusEyebrow: 'Notre mandat',
     focusTitle: 'Trois piliers. Une exigence : la sécurité sans freiner la science.',
     focusText:
-      'Les avancées dans le quantique, la chimie, les sciences du vivant et les semi-conducteurs sont des atouts stratégiques. Nous aidons les États et les institutions à les protéger, à respecter le droit international et à bâtir la résilience numérique nécessaire pour rester en tête.',
+      'Les avancées scientifiques et technologiques sont des atouts stratégiques pour chaque nation. Nous aidons les États et les institutions à les protéger, à respecter le droit international et à bâtir la résilience numérique nécessaire pour rester en tête.',
     pillars: [
       {
         title: 'Sécurité de la recherche',
@@ -79,7 +79,7 @@ export const fr: Dictionary = {
     missionEyebrow: 'Notre mission',
     missionTitle: 'Transformer la puissance scientifique en un bien public sûr et durable',
     missionParagraphs: [
-      'Les progrès en biologie, en chimie, en informatique quantique et dans les semi-conducteurs avancent plus vite que les règles conçues pour les encadrer. C’est dans cet écart que naissent les risques, et c’est là que nous intervenons.',
+      'Les innovations scientifiques et technologiques progressent plus vite que les règles conçues pour les encadrer. C’est dans cet écart que naissent les risques, et c’est là que nous intervenons.',
       'Nous donnons aux États et aux institutions les connaissances techniques, les cadres réglementaires et les réseaux professionnels nécessaires pour concevoir des politiques solides et prendre part à la science de pointe à armes égales, conformément aux normes de sanctions, de contrôle des exportations et de sécurité dont dépend la coopération internationale.',
       'En conjuguant expertise en sécurité, savoir-faire en matière de conformité et dialogue diplomatique et académique soutenu, nous faisons de l’innovation une source de confiance et de stabilité, et non une exposition stratégique.',
     ],
@@ -143,7 +143,7 @@ export const fr: Dictionary = {
       },
       {
         title: 'Action publique et gouvernance des technologies émergentes',
-        text: 'Cadres de gouvernance pour maîtriser les risques stratégiques, sécuritaires et éthiques de l’intelligence artificielle, du calcul quantique, de la biologie de synthèse, de la chimie avancée, des semi-conducteurs et des infrastructures spatiales, avant leur mise en service opérationnelle.',
+        text: 'Cadres de gouvernance pour maîtriser les risques stratégiques, sécuritaires et éthiques des technologies émergentes, avant leur mise en service opérationnelle.',
       },
       {
         title: 'Renforcement des capacités et formation',

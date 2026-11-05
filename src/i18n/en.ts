@@ -45,14 +45,14 @@ export const en = {
     heroImageAlt: 'Earth at night seen from space, with city lights glowing across the globe',
     heroTitle: 'Securing frontier science against those who would misuse it',
     heroText:
-      'Compliance and Capacity for Science and Innovation X protects the research that will define the next decade, from quantum and semiconductors to biotechnology and chemistry, against illicit finance, proliferation and foreign interference.',
+      'Compliance and Capacity for Science and Innovation X protects the research that will define the next decade, from emerging technologies to scientific breakthroughs, against illicit finance, proliferation and foreign interference.',
     aboutUs: 'Who we are',
     ourInterventions: 'What we do',
     partnerWithUs: 'Partner with us',
     focusEyebrow: 'Our mandate',
     focusTitle: 'Three pillars. One standard: security without stalling science.',
     focusText:
-      'Breakthroughs in quantum, chemistry, life sciences and semiconductors are strategic assets. We help states and institutions protect them, meet international law and build the digital resilience to lead.',
+      'Scientific and technological breakthroughs are strategic assets for every nation. We help states and institutions protect them, meet international law and build the digital resilience to lead.',
     pillars: [
       {
         title: 'Research security',
@@ -77,7 +77,7 @@ export const en = {
     missionEyebrow: 'Our mission',
     missionTitle: 'Turning scientific power into secure, lasting public benefit',
     missionParagraphs: [
-      'Advances in biology, chemistry, quantum computing and semiconductors are moving faster than the rules built to govern them. That gap is where risk enters, and it is where we work.',
+      'Scientific and technological innovations are advancing faster than the rules built to govern them. That gap is where risk enters, and it is where we work.',
       'We give states and institutions the technical knowledge, regulatory frameworks and professional networks to write sound policy and to take part in frontier science on equal terms, in line with the sanctions, export control and security standards that international cooperation depends on.',
       'By combining security expertise, compliance know-how and sustained diplomatic and academic dialogue, we make innovation a source of trust and stability, not strategic exposure.',
     ],
@@ -141,7 +141,7 @@ export const en = {
       },
       {
         title: 'Policy and emerging technology governance',
-        text: 'Governance frameworks for the strategic, security and ethical risks of artificial intelligence, quantum computing, synthetic biology, advanced chemistry, semiconductors and space infrastructure, set before those technologies reach operational use.',
+        text: 'Governance frameworks for the strategic, security and ethical risks of emerging technologies, set before they reach operational use.',
       },
       {
         title: 'Capacity building and training',
