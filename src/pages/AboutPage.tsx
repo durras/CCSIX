@@ -3,8 +3,6 @@ import CallToAction from '@/components/CallToAction';
 import PageBanner from '@/components/PageBanner';
 import { useLanguage } from '@/i18n/LanguageProvider';
 
-const TEAM_SLOTS = [0, 1, 2];
-
 export default function AboutPage() {
   const { t } = useLanguage();
   const { about } = t;
@@ -78,13 +76,12 @@ export default function AboutPage() {
             <h2 className="mt-4 text-3xl font-semibold text-primary-900 sm:text-4xl">{about.teamTitle}</h2>
           </div>
           <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {TEAM_SLOTS.map((slot) => (
-              <article key={slot} className="group">
+            {about.teamMembers.map((member) => (
+              <article key={member.name} className="group">
                 <div className="flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl bg-primary-100 text-primary-400 transition-colors duration-300 group-hover:bg-primary-200">
                   <User className="h-16 w-16" aria-hidden="true" />
                 </div>
-                <h3 className="mt-6 text-xl font-semibold text-primary-900">{about.teamMemberName}</h3>
-                <p className="mt-1 text-primary-700">{about.teamMemberTitle}</p>
+                <h3 className="mt-6 text-xl font-semibold text-primary-900">{member.name}</h3>
               </article>
             ))}
           </div>

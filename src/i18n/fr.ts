@@ -114,8 +114,11 @@ export const fr: Dictionary = {
     ],
     teamEyebrow: 'Notre équipe',
     teamTitle: 'Les personnes qui animent notre action',
-    teamMemberName: 'Nom du membre de l’équipe',
-    teamMemberTitle: 'Intitulé du poste',
+    teamMembers: [
+      { name: 'Durra Sahtout' },
+      { name: 'Enrico Carisch' },
+      { name: 'Alba Delgado' },
+    ],
     ctaTitle: 'De la science de pointe à une sécurité internationale durable',
     ctaDescription:
       'Découvrez comment nous travaillons avec les États, les institutions et les réseaux internationaux pour transformer la force scientifique et technologique en une sécurité qui dure.',

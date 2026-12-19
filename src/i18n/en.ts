@@ -112,8 +112,11 @@ export const en = {
     ],
     teamEyebrow: 'Our team',
     teamTitle: 'The people behind our work',
-    teamMemberName: 'Team member name',
-    teamMemberTitle: 'Job title',
+    teamMembers: [
+      { name: 'Durra Sahtout' },
+      { name: 'Enrico Carisch' },
+      { name: 'Alba Delgado' },
+    ],
     ctaTitle: 'From frontier science to lasting international security',
     ctaDescription:
       'Discover how we work with states, institutions and international networks to turn scientific and technological strength into security that lasts.',
