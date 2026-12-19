@@ -43,28 +43,28 @@ export const en = {
   },
   home: {
     heroImageAlt: 'Earth at night seen from space, with city lights glowing across the globe',
-    heroTitle: 'Securing frontier science and technology against illicit proliferation and misuse',
+    heroTitle: 'Securing frontier science and technology for international and national security',
     heroText:
-      'Compliance and Capacity for Science and Innovation X addresses strategic risks across emerging technologies and scientific innovation—countering UN sanctions evasion, state and non-state cyber intrusions, technology-enabled trafficking, and dual-use diversion through risk assessments, advisory, training, and technical support.',
+      'Compliance and Capacity for Science and Innovation X addresses strategic risks across emerging technologies and scientific innovation—countering illicit proliferation, state and non-state cyber intrusions, technology-enabled trafficking, and dual-use diversion through risk assessments, advisory, training, and technical support.',
     aboutUs: 'Who we are',
     ourInterventions: 'What we do',
     partnerWithUs: 'Partner with us',
     focusEyebrow: 'OUR MANDATE',
     focusTitle: 'Three pillars. One standard: strategic security without stalling innovation.',
     focusText:
-      'Emerging technologies and scientific advances are critical strategic assets. We equip states and institutions to assess risk, comply with international law, and maintain resilient digital capacity.',
+      'Emerging technologies and scientific advances are critical strategic assets. We equip states and institutions to assess risk, comply with international law, and strengthen national and international resilience.',
     pillars: [
       {
         title: 'Research & Innovation Security',
         text: 'Protect sensitive research and emerging technologies from illicit financing, dual-use diversion, and foreign interference while preserving trusted international cooperation.',
       },
       {
-        title: 'Sanctions, Export Controls & Governance',
-        text: 'Operationalize frameworks covering UN sanctions regimes, evasion detection, export controls, data protection, and AI governance across jurisdictions.',
+        title: 'Strategic Governance & Regulatory Compliance',
+        text: 'Operationalize frameworks covering international compliance, export controls, sanctions regimes, data protection, and AI governance across jurisdictions.',
       },
       {
         title: 'Cyber Resilience & Technical Capacity',
-        text: 'Strengthen digital infrastructure against state-sponsored espionage, armed-group intrusions, sabotage, and technology-enabled trafficking.',
+        text: 'Strengthen critical digital infrastructure against state-sponsored espionage, armed-group intrusions, sabotage, and technology-enabled trafficking.',
       },
     ],
   },
@@ -72,21 +72,21 @@ export const en = {
     bannerEyebrow: 'WHO WE ARE',
     bannerTitle: 'Expertise at the intersection of technology, security, and international law',
     bannerDescription:
-      'An independent non-profit organisation in France. We strengthen institutional capacity, regulatory compliance, and technical safeguards in science and innovation to support international peace and security.',
+      'An independent non-profit organisation in France. We strengthen institutional capacity, regulatory compliance, and technical safeguards in science and innovation to support national resilience and international security.',
     bannerImageAlt: 'Researchers discussing data in a laboratory, wearing safety gear',
     missionEyebrow: 'OUR MISSION',
-    missionTitle: 'Closing the gap between technological innovation and global security governance',
+    missionTitle: 'Closing the gap between technological innovation and strategic security',
     missionParagraphs: [
-      'Technological and scientific innovation evolves faster than the legal and regulatory mechanisms designed to govern it. That gap creates strategic exposure.',
-      'We provide states and institutions with risk assessments, regulatory advisory, applied training, and technical support aligned with international sanctions, export control, and security standards.',
-      'By combining threat analysis, compliance expertise, and neutral technical dialogue, we help ensure innovation reinforces stability rather than strategic risk.',
+      'Technological and scientific innovation evolves faster than the legal and regulatory mechanisms designed to govern it. That gap creates national and international security exposure.',
+      'We provide states and institutions with risk assessments, regulatory advisory, applied training, and technical support aligned with international law, export controls, and security standards.',
+      'By combining threat analysis, compliance expertise, and neutral technical dialogue, we help ensure innovation reinforces strategic stability rather than systemic risk.',
     ],
     valuesEyebrow: 'OUR VALUES',
     valuesTitle: 'The principles that govern our work',
     values: [
       {
         title: 'Security',
-        text: 'Counter proliferation, illicit financing, cyber intrusions, and the misuse of dual-use and technologically enabled systems.',
+        text: 'Safeguard national and international stability against proliferation, illicit financing, cyber intrusions, and the misuse of dual-use and technologically enabled systems.',
       },
       {
         title: 'Peace',
@@ -105,9 +105,9 @@ export const en = {
     objectivesTitle: 'Where we concentrate our efforts',
     objectives: [
       'Strengthen research security, cyber resilience, and governance inside partner institutions.',
-      'Build policy frameworks enabling science and innovation ecosystems to meet UN sanctions, export control, data protection, and AI obligations.',
+      'Build policy frameworks enabling science and innovation ecosystems to meet export control, international compliance, data protection, and AI obligations.',
       'Equip public and academic leaders to assess strategic risks, from dual-use diversion and illicit trafficking to state and non-state cyber threats.',
-      'Foster neutral dialogue between scientific communities and policymakers to reinforce international security.',
+      'Foster neutral dialogue between scientific communities and policymakers to reinforce national and international security.',
       'Prevent the misuse of emerging and technologically enabled capabilities that threaten global stability.',
     ],
     teamEyebrow: 'Our team',
@@ -120,7 +120,7 @@ export const en = {
   },
   interventions: {
     bannerEyebrow: 'PROGRAMS',
-    bannerTitle: 'Operational expertise in technology, policy, and security',
+    bannerTitle: 'Operational expertise in technology, policy, and strategic security',
     bannerDescription:
       'Every programme is tailored to the strategic, regulatory, and technical threat landscape of the institution. We combine risk assessments, advisory, applied training, and technical support to build lasting capacity.',
     bannerImageAlt: 'Adults learning digital skills in a technology training workshop',
@@ -129,23 +129,23 @@ export const en = {
     services: [
       {
         title: 'Risk Assessments',
-        text: 'Diagnostics covering institutional exposure to UN sanctions evasion, illicit procurement, foreign interference, dual-use diversion, and cyber vulnerabilities, paired with actionable recommendations.',
+        text: 'Diagnostics covering institutional exposure to foreign interference, illicit procurement, dual-use diversion, compliance gaps, and cyber vulnerabilities, paired with actionable recommendations.',
       },
       {
         title: 'Cyber Resilience & Technical Support',
         text: 'Hardened access controls, data protection, and incident-readiness support protecting laboratories, universities, and public authorities from state and non-state intrusions and sabotage.',
       },
       {
-        title: 'Sanctions, Export Control & AI Compliance',
-        text: 'Neutral advisory on UN sanctions regimes, export controls, dual-use technologies, data protection, and AI regulation so cross-border programmes meet international standards.',
+        title: 'Regulatory Compliance, Export Controls & AI',
+        text: 'Neutral advisory on export controls, sanctions compliance, dual-use technologies, data protection, and AI regulation so cross-border programmes meet international standards.',
       },
       {
         title: 'Emerging Technology Governance',
-        text: 'Policy and governance frameworks addressing the strategic and security risks of emerging and technologically enabled systems before operational deployment.',
+        text: 'Policy and governance frameworks addressing the national and international security risks of emerging and technologically enabled systems before operational deployment.',
       },
       {
         title: 'Capacity Building & Training',
-        text: 'Applied workshops, exercises, and courses for officials, analysts, and researchers on sanctions enforcement, risk mitigation, and secure innovation.',
+        text: 'Applied workshops, exercises, and courses for officials, analysts, and researchers on threat assessment, risk mitigation, regulatory compliance, and secure innovation.',
       },
       {
         title: 'Dialogue for Peace',
@@ -166,18 +166,18 @@ export const en = {
   },
   partners: {
     bannerEyebrow: 'PARTNERS',
-    bannerTitle: 'Working across borders and disciplines for international security',
+    bannerTitle: 'Working across borders and disciplines for strategic security',
     bannerDescription:
       'Effective threat reduction requires coordinated action across jurisdictions. We collaborate with states, institutions, and multilateral networks to implement durable compliance and security frameworks.',
     bannerImageAlt: 'Diplomats shaking hands across flags at an international agreement',
     howEyebrow: 'HOW WE PARTNER',
     howTitle: 'Two ways to work with us',
     howText:
-      'We collaborate with public authorities, research institutions, and international networks to advance technology security, compliance, and international peace.',
+      'We collaborate with public authorities, research institutions, and international networks to advance technology security, compliance, and national and international stability.',
     models: [
       {
         title: 'Network partners',
-        text: 'International organisations and networks working to counter sanctions evasion, illicit financing, technology-enabled trafficking, and misuse through shared standards.',
+        text: 'International organisations and networks working to counter illicit financing, proliferation, technology-enabled trafficking, and misuse through shared standards.',
       },
       {
         title: 'Institutional partners',
