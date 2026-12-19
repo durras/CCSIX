@@ -47,7 +47,7 @@ export const en = {
     heroText:
       'Compliance and Capacity for Science and Innovation X addresses strategic risks across emerging technologies and scientific innovation—countering illicit proliferation, state and non-state cyber intrusions, technology-enabled trafficking, and dual-use diversion through risk assessments, advisory, training, and technical support.',
     aboutUs: 'Who we are',
-    ourInterventions: 'What we do',
+    ourInterventions: 'Programs',
     partnerWithUs: 'Partner with us',
     focusEyebrow: 'OUR MANDATE',
     focusTitle: 'Three pillars. One standard: strategic security without stalling innovation.',
